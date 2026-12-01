@@ -25,9 +25,9 @@ struct ConnectGuideView: View {
                 }
 
                 VStack(alignment: .leading, spacing: 12) {
-                    stepRow(number: "1", title: "Open Parents mode", detail: "Tap the gear icon in the bottom-right corner and enter your Parent PIN.")
+                    stepRow(number: "1", title: "Open Parents mode", detail: "Tap the gear icon in the bottom-right corner (or Parents on the lock screen) and enter your Parent PIN.")
                     stepRow(number: "2", title: "Unlock tablet temporarily", detail: "Go to Tablet → Kid lock → tap Unlock tablet (stay on the Parents screen).")
-                    stepRow(number: "3", title: "Turn on File transfer", detail: "Swipe down from the top edge, tap “Charging this device via USB”, and pick File transfer.")
+                    stepRow(number: "3", title: "Turn on File transfer", detail: "Swipe down twice from the top-left edge, tap Android System → “Charging this device via USB” (Tap for more options), and pick File transfers/Android Auto.")
                 }
                 .padding(18)
                 .frame(maxWidth: 490)
@@ -57,7 +57,7 @@ struct ConnectGuideView: View {
 
                 VStack(alignment: .leading, spacing: 12) {
                     stepRow(number: "1", title: "Wake and unlock the tablet", detail: "Keep the screen awake on the Parents screen while copying files.")
-                    stepRow(number: "2", title: "Confirm File transfer is selected", detail: "Swipe down from the top edge and make sure USB is set to File transfer (MTP).")
+                    stepRow(number: "2", title: "Confirm File transfer is selected", detail: "Swipe down twice from the top-left edge and make sure USB is set to File transfers/Android Auto.")
                 }
                 .padding(18)
                 .frame(maxWidth: 490)
