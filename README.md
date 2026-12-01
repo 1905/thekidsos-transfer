@@ -29,14 +29,24 @@ A friendly, Finder-style macOS app built for **TheKids OS** parents to browse ta
 
 > **Before plugging in:** Quit **Android File Transfer**, **OpenMTP**, **Image Capture**, or **Preview** if open — macOS only allows one app at a time to talk to a tablet over USB MTP.
 
+> **Why is "File transfer" needed?** Android always connects over USB in **Charging only (No data transfer)** mode by default for security — neither macOS nor an app can expose tablet storage until you pick **File transfers** on the tablet. Because TheKids OS **Kid lock** hides the Android notification shade, you briefly unlock Kid lock first. *(Developer note: if USB debugging is enabled and `adb` is installed on your Mac, TheKids Transfer connects automatically via USB ADB without Step 3.)*
+
 1. Plug your tablet into your Mac with a **USB data cable** and open **TheKids Transfer**.
 2. On the tablet:
-   1. Tap the **gear icon (⚙️)** in the bottom-right corner and enter your **Parent PIN**.
-   2. Open **Tablet → Kid lock → Unlock tablet** *(keep the screen awake on the Parents screen while copying)*.
-   3. Swipe down from the top edge, tap **Charging this device via USB**, and select **File transfer**.
+   1. **Open Parents mode:** Tap the **gear icon (⚙️)** in the bottom-right corner *(or **Parents** on the screen-time lock screen)* and enter your **Parent PIN**.
+   2. **Unlock Kid lock temporarily:** Open the **Tablet** tab (bottom-right) and tap **Unlock tablet** under **Kid lock**. Keep the screen awake on the Parents screen while copying.
+   3. **Turn on File transfer:**
+      - Swipe down **twice from the top-left edge** of the screen *(the first swipe reveals the status bar from fullscreen; the second opens Notifications — avoid the top-right corner, which opens Control Center instead)*.
+      - Find the **Android System** notification (`Charging this device via USB` → **Tap for more options.** — if the group is collapsed, tap it once to expand).
+      - In **Use USB for**, choose **File transfers/Android Auto**.
+
+| 1. Tablet → Unlock tablet | 2. Swipe down twice (top-left) → tap USB notification | 3. Pick File transfers/Android Auto |
+| :---: | :---: | :---: |
+| ![Tap Unlock tablet under Kid lock in Parents → Tablet](docs/usb-step-1-unlock.png) | ![Swipe down twice from top-left and tap Android System USB notification](docs/usb-step-2-notification.png) | ![Select File transfers/Android Auto in Use USB for dialog](docs/usb-step-3-file-transfer.png) |
+
 3. **TheKids Transfer** connects automatically and opens your tablet's **Books** folder.
 
-> **When you finish:** Unplug the USB cable and tap **Done** / re-enable **Kid lock** on the tablet to return to the kid kiosk.
+> **When you finish:** Unplug the USB cable and tap **Done** *(or **Lock now**)* on the tablet to re-enable **Kid lock**.
 
 ### 3. Add Books for ReadMe
 
